@@ -1,0 +1,196 @@
+{
+  "language": "en",
+  "disc": "SLPS-00342",
+  "policy": "English name order. Use ranks on the radio and first names among friends. Drop generic honorifics when they add no information. Keep EXPERT in capitals. Preserve aliases. Unknown pronouns and name readings remain provisional.",
+  "references": {
+    "roster": "https://consoledictionary.com/games/20563",
+    "credits": "https://www.mobygames.com/game/59532/expert/credits/playstation/",
+    "lead": "https://buttonmasher.org/games/expert",
+    "primary": "Original KUMA.BIN descriptor IDs. Voice notes are interpretations from these scenes."
+  },
+  "people": [
+    {
+      "jp": "工藤たくや",
+      "en": "Takuya Kudo",
+      "role": "EXPERT combat operative",
+      "voice": "terse on radio, haunted in private",
+      "gender": "male",
+      "id": 61,
+      "reference": "roster"
+    },
+    {
+      "jp": "赤城秀一",
+      "en": "Captain Akagi",
+      "role": "Shuichi Akagi, unit commander",
+      "voice": "direct, severe about casualties",
+      "gender": null,
+      "id": 30,
+      "reference": "roster"
+    },
+    {
+      "jp": "尾崎洋介",
+      "en": "Yosuke Ozaki",
+      "role": "bomb disposal, ex-programmer",
+      "voice": "technical, jokes under pressure",
+      "gender": "male",
+      "id": 323,
+      "reference": "roster"
+    },
+    {
+      "jp": "玉城健",
+      "en": "Ken Tamaki",
+      "role": "combat specialist",
+      "voice": "blunt, competitive",
+      "gender": null,
+      "id": 677,
+      "reference": "roster"
+    },
+    {
+      "jp": "香取雅彦",
+      "en": "Katori",
+      "role": "Masahiko Katori, supply",
+      "voice": "brief acknowledgments",
+      "gender": null,
+      "id": 82,
+      "reference": "roster"
+    },
+    {
+      "jp": "木下",
+      "en": "Kinoshita",
+      "role": "intelligence",
+      "voice": "brief acknowledgments",
+      "gender": null,
+      "id": 87,
+      "reference": "primary"
+    },
+    {
+      "jp": "ＹＵＫＩ",
+      "en": "Yuki",
+      "role": "knife fighter",
+      "voice": "playful threats",
+      "gender": "female",
+      "id": 234,
+      "reference": "primary"
+    },
+    {
+      "jp": "マクガイア＝Ｂ＝ジャクソン",
+      "en": "McGuire B. Jackson",
+      "role": "McGuire Group chairman",
+      "voice": "formal, vengeful",
+      "gender": "male",
+      "id": 846,
+      "reference": "primary"
+    },
+    {
+      "jp": "後藤信博",
+      "en": "Director Nobuhiro Goto",
+      "role": "EXPERT director",
+      "voice": "self-assured and didactic",
+      "gender": null,
+      "id": 1077,
+      "reference": "roster"
+    }
+  ],
+  "terms": [
+    {
+      "jp": "ＥＸＰＥＲＴ",
+      "en": "EXPERT"
+    },
+    {
+      "jp": "特殊処理０班",
+      "en": "Special Operations Unit Zero"
+    },
+    {
+      "jp": "防衛庁",
+      "en": "Defense Agency"
+    },
+    {
+      "jp": "自衛隊",
+      "en": "Self-Defense Forces"
+    },
+    {
+      "jp": "マクガイア・コンツェルン",
+      "en": "McGuire Group"
+    },
+    {
+      "jp": "ルナティックウルフ",
+      "en": "Lunatic Wolf"
+    },
+    {
+      "jp": "Ａ国",
+      "en": "Country A"
+    },
+    {
+      "jp": "会長室",
+      "en": "chairman's office"
+    },
+    {
+      "jp": "駐車場",
+      "en": "Garage"
+    },
+    {
+      "jp": "ホテル",
+      "en": "Hotel"
+    },
+    {
+      "jp": "電力室",
+      "en": "Power Room"
+    },
+    {
+      "jp": "研究所",
+      "en": "Lab"
+    },
+    {
+      "jp": "オフィス",
+      "en": "Office"
+    },
+    {
+      "jp": "カードキー",
+      "en": "keycard"
+    },
+    {
+      "jp": "神風",
+      "en": "KAMIKAZE"
+    },
+    {
+      "jp": "ダルムシュタット",
+      "en": "Darmstadt"
+    },
+    {
+      "jp": "ヘブンズ・モンロー",
+      "en": "Heaven's Monroe"
+    },
+    {
+      "jp": "子",
+      "en": "Rat"
+    },
+    {
+      "jp": "午",
+      "en": "Horse"
+    },
+    {
+      "jp": "亥",
+      "en": "Boar"
+    },
+    {
+      "jp": "スタン銃",
+      "en": "stun gun"
+    },
+    {
+      "jp": "マシンガン",
+      "en": "machine gun"
+    },
+    {
+      "jp": "バズーカ",
+      "en": "bazooka"
+    },
+    {
+      "jp": "四連ランチャー",
+      "en": "four-barrel launcher"
+    },
+    {
+      "jp": "ショットガン",
+      "en": "shotgun"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.png binary
+tools/fusion/**/LICENSE*.txt -text
+tools/fusion/**/OFL.txt -text

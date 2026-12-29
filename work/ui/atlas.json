@@ -1,0 +1,2711 @@
+[
+ {
+  "file": "CHR/MAP3/M3TIM.ALL",
+  "tim": 8,
+  "xywh": [
+   0,
+   18,
+   32,
+   13
+  ],
+  "en": "RISK",
+  "advance": 25,
+  "fontSize": 12,
+  "ink": [
+   3,
+   19,
+   24,
+   9
+  ],
+  "id": "M3TIM-8-0-18",
+  "crc": "3af4f69ea8ca9411"
+ },
+ {
+  "file": "CHR/MAPCOM/COMOTIM.ALL",
+  "tim": 25,
+  "xywh": [
+   1,
+   7,
+   30,
+   16
+  ],
+  "en": "RAT",
+  "advance": 18,
+  "fontSize": 10,
+  "ink": [
+   7,
+   11,
+   17,
+   7
+  ],
+  "id": "COMOTIM-25-1-7",
+  "crc": "bbbcba39e37a91ea"
+ },
+ {
+  "file": "CHR/MAPCOM/COMOTIM.ALL",
+  "tim": 26,
+  "xywh": [
+   1,
+   7,
+   30,
+   16
+  ],
+  "en": "BOAR",
+  "advance": 24,
+  "fontSize": 10,
+  "ink": [
+   4,
+   11,
+   23,
+   7
+  ],
+  "id": "COMOTIM-26-1-7",
+  "crc": "88fc4939d0698bf4"
+ },
+ {
+  "file": "CHR/MAPCOM/COMOTIM.ALL",
+  "tim": 27,
+  "xywh": [
+   1,
+   7,
+   30,
+   16
+  ],
+  "en": "HORSE",
+  "advance": 30,
+  "fontSize": 10,
+  "ink": [
+   1,
+   11,
+   29,
+   7
+  ],
+  "id": "COMOTIM-27-1-7",
+  "crc": "c0ea94d1ab4a8398"
+ },
+ {
+  "file": "CHR/WINDOW/GM_OVER.ALL",
+  "tim": 3,
+  "xywh": [
+   0,
+   16,
+   48,
+   16
+  ],
+  "en": "Hotel",
+  "advance": 28,
+  "fontSize": 12,
+  "ink": [
+   10,
+   19,
+   27,
+   9
+  ],
+  "id": "GM_OVER-3-0-16",
+  "crc": "722197443c62999d"
+ },
+ {
+  "file": "CHR/WINDOW/GM_OVER.ALL",
+  "tim": 3,
+  "xywh": [
+   48,
+   16,
+   48,
+   16
+  ],
+  "en": "Power",
+  "advance": 32,
+  "fontSize": 12,
+  "ink": [
+   56,
+   19,
+   31,
+   9
+  ],
+  "id": "GM_OVER-3-48-16",
+  "crc": "649328df9faaefad"
+ },
+ {
+  "file": "CHR/WINDOW/GM_OVER.ALL",
+  "tim": 3,
+  "xywh": [
+   0,
+   32,
+   48,
+   16
+  ],
+  "en": "Lab",
+  "advance": 18,
+  "fontSize": 12,
+  "ink": [
+   15,
+   35,
+   17,
+   9
+  ],
+  "id": "GM_OVER-3-0-32",
+  "crc": "52012e2307c1f8c0"
+ },
+ {
+  "file": "CHR/WINDOW/GM_OVER.ALL",
+  "tim": 3,
+  "xywh": [
+   48,
+   32,
+   48,
+   16
+  ],
+  "en": "Garage",
+  "advance": 36,
+  "fontSize": 12,
+  "ink": [
+   54,
+   34,
+   35,
+   11
+  ],
+  "id": "GM_OVER-3-48-32",
+  "crc": "d1ac0cbcf9ab94c4"
+ },
+ {
+  "file": "CHR/WINDOW/GM_OVER.ALL",
+  "tim": 3,
+  "xywh": [
+   0,
+   48,
+   96,
+   8
+  ],
+  "en": "Office",
+  "advance": 30,
+  "fontSize": 10,
+  "ink": [
+   1,
+   48,
+   29,
+   7
+  ],
+  "id": "GM_OVER-3-0-48",
+  "crc": "d69f8d586529cb68"
+ },
+ {
+  "file": "CHR/WINDOW/GM_OVER.ALL",
+  "tim": 4,
+  "xywh": [
+   7,
+   4,
+   242,
+   16
+  ],
+  "en": "Up/Down: Select    { OK    } Exit",
+  "advance": 203,
+  "fontSize": 12,
+  "ink": [
+   27,
+   6,
+   202,
+   12
+  ],
+  "id": "GM_OVER-4-7-4",
+  "crc": "4f110d1dddd3cb3d"
+ },
+ {
+  "file": "CHR/WINDOW/HANTIM.ALL",
+  "tim": 2,
+  "xywh": [
+   1,
+   1,
+   110,
+   30
+  ],
+  "en": "SAVING",
+  "advance": 34,
+  "fontSize": 10,
+  "ink": [
+   22,
+   8,
+   66,
+   14
+  ],
+  "id": "HANTIM-2-1-1",
+  "crc": "03e75249631d5343"
+ },
+ {
+  "file": "CHR/WINDOW/HANTIM.ALL",
+  "tim": 2,
+  "xywh": [
+   1,
+   33,
+   110,
+   30
+  ],
+  "en": "Use this file?",
+  "advance": 77,
+  "fontSize": 12,
+  "ink": [
+   17,
+   43,
+   76,
+   9
+  ],
+  "id": "HANTIM-2-1-33",
+  "crc": "fc0ea33b23d9c8a0"
+ },
+ {
+  "file": "CHR/WINDOW/HANTIM.ALL",
+  "tim": 2,
+  "xywh": [
+   1,
+   65,
+   110,
+   30
+  ],
+  "en": "SAVED",
+  "advance": 30,
+  "fontSize": 10,
+  "ink": [
+   26,
+   72,
+   58,
+   14
+  ],
+  "id": "HANTIM-2-1-65",
+  "crc": "5e881a2c2d9f72de"
+ },
+ {
+  "file": "CHR/WINDOW/HANTIM.ALL",
+  "tim": 2,
+  "xywh": [
+   1,
+   97,
+   110,
+   30
+  ],
+  "en": "SAVE GAME",
+  "advance": 55,
+  "fontSize": 10,
+  "ink": [
+   1,
+   104,
+   108,
+   14
+  ],
+  "id": "HANTIM-2-1-97",
+  "crc": "c3c633c8f694764e"
+ },
+ {
+  "file": "CHR/WINDOW/S_CLRTIM.ALL",
+  "tim": 0,
+  "xywh": [
+   2,
+   2,
+   82,
+   16
+  ],
+  "en": "Floors",
+  "advance": 40,
+  "fontSize": 12,
+  "ink": [
+   3,
+   5,
+   39,
+   9
+  ],
+  "id": "S_CLRTIM-0-2-2",
+  "crc": "2a54289a2faf7786"
+ },
+ {
+  "file": "CHR/WINDOW/S_CLRTIM.ALL",
+  "tim": 0,
+  "xywh": [
+   2,
+   22,
+   82,
+   16
+  ],
+  "en": "Time",
+  "advance": 30,
+  "fontSize": 12,
+  "ink": [
+   3,
+   25,
+   29,
+   9
+  ],
+  "id": "S_CLRTIM-0-2-22",
+  "crc": "1c358442aa476039"
+ },
+ {
+  "file": "CHR/WINDOW/S_CLRTIM.ALL",
+  "tim": 0,
+  "xywh": [
+   2,
+   42,
+   82,
+   16
+  ],
+  "en": "Continues",
+  "advance": 61,
+  "fontSize": 12,
+  "ink": [
+   3,
+   45,
+   60,
+   9
+  ],
+  "id": "S_CLRTIM-0-2-42",
+  "crc": "21b403eb3c426a95"
+ },
+ {
+  "file": "CHR/WINDOW/S_CLRTIM.ALL",
+  "tim": 0,
+  "xywh": [
+   2,
+   62,
+   82,
+   16
+  ],
+  "en": "Progress",
+  "advance": 55,
+  "fontSize": 12,
+  "ink": [
+   3,
+   64,
+   54,
+   11
+  ],
+  "id": "S_CLRTIM-0-2-62",
+  "crc": "2151fdb9560354c9"
+ },
+ {
+  "file": "CHR/WINDOW/S_CLRTIM.ALL",
+  "tim": 0,
+  "xywh": [
+   2,
+   82,
+   82,
+   16
+  ],
+  "en": "Kills",
+  "advance": 30,
+  "fontSize": 12,
+  "ink": [
+   3,
+   85,
+   29,
+   9
+  ],
+  "id": "S_CLRTIM-0-2-82",
+  "crc": "bf93c42f294a2d88"
+ },
+ {
+  "file": "CHR/WINDOW/S_CLRTIM.ALL",
+  "tim": 0,
+  "xywh": [
+   2,
+   102,
+   82,
+   16
+  ],
+  "en": "Health",
+  "advance": 40,
+  "fontSize": 12,
+  "ink": [
+   3,
+   105,
+   39,
+   9
+  ],
+  "id": "S_CLRTIM-0-2-102",
+  "crc": "248bcf875bde38b1"
+ },
+ {
+  "file": "CHR/WINDOW/S_CLRTIM.ALL",
+  "tim": 0,
+  "xywh": [
+   2,
+   122,
+   82,
+   16
+  ],
+  "en": "Shots",
+  "advance": 35,
+  "fontSize": 12,
+  "ink": [
+   3,
+   125,
+   34,
+   9
+  ],
+  "id": "S_CLRTIM-0-2-122",
+  "crc": "49dac150bec5fff0"
+ },
+ {
+  "file": "CHR/WINDOW/S_CLRTIM.ALL",
+  "tim": 0,
+  "xywh": [
+   2,
+   142,
+   82,
+   16
+  ],
+  "en": "Handgun",
+  "advance": 50,
+  "fontSize": 12,
+  "ink": [
+   3,
+   144,
+   49,
+   11
+  ],
+  "id": "S_CLRTIM-0-2-142",
+  "crc": "85cf07b2c9c9b4c6"
+ },
+ {
+  "file": "CHR/WINDOW/S_CLRTIM.ALL",
+  "tim": 0,
+  "xywh": [
+   130,
+   2,
+   82,
+   16
+  ],
+  "en": "MG ammo",
+  "advance": 56,
+  "fontSize": 12,
+  "ink": [
+   131,
+   5,
+   55,
+   9
+  ],
+  "id": "S_CLRTIM-0-130-2",
+  "crc": "4f6b4dc060897774"
+ },
+ {
+  "file": "CHR/WINDOW/S_CLRTIM.ALL",
+  "tim": 0,
+  "xywh": [
+   130,
+   22,
+   82,
+   16
+  ],
+  "en": "Shells",
+  "advance": 39,
+  "fontSize": 12,
+  "ink": [
+   131,
+   25,
+   38,
+   9
+  ],
+  "id": "S_CLRTIM-0-130-22",
+  "crc": "9e3af2128a5a7265"
+ },
+ {
+  "file": "CHR/WINDOW/S_CLRTIM.ALL",
+  "tim": 0,
+  "xywh": [
+   130,
+   42,
+   82,
+   16
+  ],
+  "en": "Stun ammo",
+  "advance": 67,
+  "fontSize": 12,
+  "ink": [
+   131,
+   45,
+   66,
+   9
+  ],
+  "id": "S_CLRTIM-0-130-42",
+  "crc": "3bfcebea8d922f0a"
+ },
+ {
+  "file": "CHR/WINDOW/S_CLRTIM.ALL",
+  "tim": 0,
+  "xywh": [
+   130,
+   62,
+   82,
+   16
+  ],
+  "en": "Rockets",
+  "advance": 49,
+  "fontSize": 12,
+  "ink": [
+   131,
+   65,
+   48,
+   9
+  ],
+  "id": "S_CLRTIM-0-130-62",
+  "crc": "3fc30455f15c8e6e"
+ },
+ {
+  "file": "CHR/WINDOW/S_CLRTIM.ALL",
+  "tim": 0,
+  "xywh": [
+   130,
+   82,
+   82,
+   16
+  ],
+  "en": "Launcher",
+  "advance": 55,
+  "fontSize": 12,
+  "ink": [
+   131,
+   85,
+   54,
+   9
+  ],
+  "id": "S_CLRTIM-0-130-82",
+  "crc": "626ddbb8bd0eb4fa"
+ },
+ {
+  "file": "CHR/WINDOW/S_CLRTIM.ALL",
+  "tim": 0,
+  "xywh": [
+   130,
+   102,
+   82,
+   16
+  ],
+  "en": "Grenades",
+  "advance": 56,
+  "fontSize": 12,
+  "ink": [
+   131,
+   105,
+   55,
+   9
+  ],
+  "id": "S_CLRTIM-0-130-102",
+  "crc": "219f0ce28255379a"
+ },
+ {
+  "file": "CHR/WINDOW/S_CLRTIM.ALL",
+  "tim": 0,
+  "xywh": [
+   130,
+   122,
+   82,
+   16
+  ],
+  "en": "Hits taken",
+  "advance": 67,
+  "fontSize": 12,
+  "ink": [
+   131,
+   125,
+   66,
+   9
+  ],
+  "id": "S_CLRTIM-0-130-122",
+  "crc": "8a35d8f2237aca32"
+ },
+ {
+  "file": "CHR/WINDOW/S_CLRTIM.ALL",
+  "tim": 0,
+  "xywh": [
+   130,
+   142,
+   82,
+   16
+  ],
+  "en": "Accuracy",
+  "advance": 57,
+  "fontSize": 12,
+  "ink": [
+   131,
+   144,
+   56,
+   11
+  ],
+  "id": "S_CLRTIM-0-130-142",
+  "crc": "0788d9073d34ba90"
+ },
+ {
+  "file": "CHR/WINDOW/S_CLRTIM.ALL",
+  "tim": 2,
+  "xywh": [
+   40,
+   112,
+   54,
+   24
+  ],
+  "en": "Exit",
+  "advance": 21,
+  "fontSize": 10,
+  "ink": [
+   47,
+   117,
+   40,
+   14
+  ],
+  "id": "S_CLRTIM-2-40-112",
+  "crc": "82ce4ae28500dcfb"
+ },
+ {
+  "file": "CHR/WINDOW/S_CLRTIM.ALL",
+  "tim": 3,
+  "xywh": [
+   0,
+   16,
+   48,
+   16
+  ],
+  "en": "Hotel",
+  "advance": 28,
+  "fontSize": 12,
+  "ink": [
+   10,
+   19,
+   27,
+   9
+  ],
+  "id": "S_CLRTIM-3-0-16",
+  "crc": "722197443c62999d"
+ },
+ {
+  "file": "CHR/WINDOW/S_CLRTIM.ALL",
+  "tim": 3,
+  "xywh": [
+   48,
+   16,
+   48,
+   16
+  ],
+  "en": "Power",
+  "advance": 32,
+  "fontSize": 12,
+  "ink": [
+   56,
+   19,
+   31,
+   9
+  ],
+  "id": "S_CLRTIM-3-48-16",
+  "crc": "649328df9faaefad"
+ },
+ {
+  "file": "CHR/WINDOW/S_CLRTIM.ALL",
+  "tim": 3,
+  "xywh": [
+   0,
+   32,
+   48,
+   16
+  ],
+  "en": "Lab",
+  "advance": 18,
+  "fontSize": 12,
+  "ink": [
+   15,
+   35,
+   17,
+   9
+  ],
+  "id": "S_CLRTIM-3-0-32",
+  "crc": "52012e2307c1f8c0"
+ },
+ {
+  "file": "CHR/WINDOW/S_CLRTIM.ALL",
+  "tim": 3,
+  "xywh": [
+   48,
+   32,
+   48,
+   16
+  ],
+  "en": "Garage",
+  "advance": 36,
+  "fontSize": 12,
+  "ink": [
+   54,
+   34,
+   35,
+   11
+  ],
+  "id": "S_CLRTIM-3-48-32",
+  "crc": "d1ac0cbcf9ab94c4"
+ },
+ {
+  "file": "CHR/WINDOW/S_CLRTIM.ALL",
+  "tim": 3,
+  "xywh": [
+   0,
+   48,
+   96,
+   8
+  ],
+  "en": "Office",
+  "advance": 30,
+  "fontSize": 10,
+  "ink": [
+   1,
+   48,
+   29,
+   7
+  ],
+  "id": "S_CLRTIM-3-0-48",
+  "crc": "d69f8d586529cb68"
+ },
+ {
+  "file": "CHR/WINDOW/S_CLRTIM.ALL",
+  "tim": 4,
+  "xywh": [
+   7,
+   4,
+   242,
+   16
+  ],
+  "en": "Up/Down: Select    { OK    } Exit",
+  "advance": 203,
+  "fontSize": 12,
+  "ink": [
+   27,
+   6,
+   202,
+   12
+  ],
+  "id": "S_CLRTIM-4-7-4",
+  "crc": "4f110d1dddd3cb3d"
+ },
+ {
+  "file": "SUPTDAT/BOM/PASS1.TIM",
+  "tim": 0,
+  "xywh": [
+   138,
+   133,
+   52,
+   13
+  ],
+  "en": "TRIES",
+  "advance": 38,
+  "fontSize": 12,
+  "ink": [
+   145,
+   135,
+   37,
+   9
+  ],
+  "id": "PASS1-0-138-133",
+  "crc": "0998189588746588"
+ },
+ {
+  "file": "SUPTDAT/BOM/PASS1.TIM",
+  "tim": 0,
+  "xywh": [
+   120,
+   168,
+   48,
+   16
+  ],
+  "en": "CHECK",
+  "advance": 40,
+  "fontSize": 12,
+  "ink": [
+   124,
+   171,
+   39,
+   9
+  ],
+  "id": "PASS1-0-120-168",
+  "crc": "c614afdea9e3c6f0"
+ },
+ {
+  "file": "SUPTDAT/BOM/PASS1.TIM",
+  "tim": 0,
+  "xywh": [
+   176,
+   168,
+   64,
+   16
+  ],
+  "en": "DISARMED",
+  "advance": 63,
+  "fontSize": 12,
+  "ink": [
+   177,
+   171,
+   62,
+   9
+  ],
+  "id": "PASS1-0-176-168",
+  "crc": "25bce0aa4a6041f5"
+ },
+ {
+  "file": "SUPTDAT/STAFF/JYANRU.TIM",
+  "tim": 0,
+  "xywh": [
+   1,
+   2,
+   78,
+   14
+  ],
+  "en": "Lead Code",
+  "advance": 55,
+  "fontSize": 12,
+  "ink": [
+   13,
+   4,
+   54,
+   9
+  ],
+  "id": "JYANRU-0-1-2",
+  "crc": "952fb6477e7707d8"
+ },
+ {
+  "file": "SUPTDAT/STAFF/JYANRU.TIM",
+  "tim": 0,
+  "xywh": [
+   1,
+   20,
+   78,
+   14
+  ],
+  "en": "Programming",
+  "advance": 67,
+  "fontSize": 12,
+  "ink": [
+   7,
+   21,
+   66,
+   11
+  ],
+  "id": "JYANRU-0-1-20",
+  "crc": "8b93b08b373a48ac"
+ },
+ {
+  "file": "SUPTDAT/STAFF/JYANRU.TIM",
+  "tim": 0,
+  "xywh": [
+   1,
+   38,
+   78,
+   14
+  ],
+  "en": "Art Design",
+  "advance": 59,
+  "fontSize": 12,
+  "ink": [
+   11,
+   39,
+   58,
+   11
+  ],
+  "id": "JYANRU-0-1-38",
+  "crc": "012dacd336d576f9"
+ },
+ {
+  "file": "SUPTDAT/STAFF/JYANRU.TIM",
+  "tim": 0,
+  "xywh": [
+   1,
+   56,
+   78,
+   14
+  ],
+  "en": "Map Design",
+  "advance": 61,
+  "fontSize": 12,
+  "ink": [
+   10,
+   57,
+   60,
+   11
+  ],
+  "id": "JYANRU-0-1-56",
+  "crc": "648244c88d81804e"
+ },
+ {
+  "file": "SUPTDAT/STAFF/JYANRU.TIM",
+  "tim": 0,
+  "xywh": [
+   1,
+   74,
+   78,
+   14
+  ],
+  "en": "Enemies",
+  "advance": 43,
+  "fontSize": 12,
+  "ink": [
+   19,
+   76,
+   42,
+   9
+  ],
+  "id": "JYANRU-0-1-74",
+  "crc": "18967001aa487af6"
+ },
+ {
+  "file": "SUPTDAT/STAFF/JYANRU.TIM",
+  "tim": 0,
+  "xywh": [
+   1,
+   92,
+   78,
+   14
+  ],
+  "en": "Subscreen",
+  "advance": 54,
+  "fontSize": 12,
+  "ink": [
+   13,
+   94,
+   53,
+   9
+  ],
+  "id": "JYANRU-0-1-92",
+  "crc": "f7486155f1475b26"
+ },
+ {
+  "file": "SUPTDAT/STAFF/JYANRU.TIM",
+  "tim": 0,
+  "xywh": [
+   1,
+   110,
+   78,
+   14
+  ],
+  "en": "Graphics",
+  "advance": 46,
+  "fontSize": 12,
+  "ink": [
+   17,
+   111,
+   45,
+   11
+  ],
+  "id": "JYANRU-0-1-110",
+  "crc": "4fdce8a2c23c113c"
+ },
+ {
+  "file": "SUPTDAT/STAFF/JYANRU.TIM",
+  "tim": 0,
+  "xywh": [
+   1,
+   128,
+   78,
+   14
+  ],
+  "en": "Movies",
+  "advance": 36,
+  "fontSize": 12,
+  "ink": [
+   22,
+   130,
+   35,
+   9
+  ],
+  "id": "JYANRU-0-1-128",
+  "crc": "00c29e0159f3baa5"
+ },
+ {
+  "file": "SUPTDAT/STAFF/JYANRU.TIM",
+  "tim": 0,
+  "xywh": [
+   1,
+   146,
+   78,
+   14
+  ],
+  "en": "Sound",
+  "advance": 31,
+  "fontSize": 12,
+  "ink": [
+   25,
+   148,
+   30,
+   9
+  ],
+  "id": "JYANRU-0-1-146",
+  "crc": "ad55db6b9c7d161f"
+ },
+ {
+  "file": "SUPTDAT/STAFF/JYANRU.TIM",
+  "tim": 0,
+  "xywh": [
+   1,
+   164,
+   78,
+   14
+  ],
+  "en": "Voice Cast",
+  "advance": 60,
+  "fontSize": 12,
+  "ink": [
+   10,
+   166,
+   59,
+   9
+  ],
+  "id": "JYANRU-0-1-164",
+  "crc": "ff3d5f57e160e32e"
+ },
+ {
+  "file": "SUPTDAT/STAFF/JYANRU.TIM",
+  "tim": 0,
+  "xywh": [
+   1,
+   182,
+   78,
+   14
+  ],
+  "en": "Publicity",
+  "advance": 48,
+  "fontSize": 12,
+  "ink": [
+   16,
+   183,
+   47,
+   11
+  ],
+  "id": "JYANRU-0-1-182",
+  "crc": "e89a720fa3a27fcb"
+ },
+ {
+  "file": "SUPTDAT/STAFF/JYANRU.TIM",
+  "tim": 0,
+  "xywh": [
+   1,
+   200,
+   78,
+   14
+  ],
+  "en": "Planning",
+  "advance": 45,
+  "fontSize": 12,
+  "ink": [
+   18,
+   201,
+   44,
+   11
+  ],
+  "id": "JYANRU-0-1-200",
+  "crc": "787657cd1aa46f7d"
+ },
+ {
+  "file": "SUPTDAT/STAFF/KOJINN_A.TIM",
+  "tim": 0,
+  "xywh": [
+   2,
+   2,
+   116,
+   14
+  ],
+  "en": "Cosworth Murakami",
+  "advance": 104,
+  "fontSize": 12,
+  "ink": [
+   8,
+   4,
+   103,
+   9
+  ],
+  "id": "KOJINN_A-0-2-2",
+  "crc": "ef0d5d7bf987e220"
+ },
+ {
+  "file": "SUPTDAT/STAFF/KOJINN_A.TIM",
+  "tim": 0,
+  "xywh": [
+   2,
+   20,
+   116,
+   14
+  ],
+  "en": "Hiroyuki Kumamoto",
+  "advance": 102,
+  "fontSize": 12,
+  "ink": [
+   9,
+   21,
+   101,
+   11
+  ],
+  "id": "KOJINN_A-0-2-20",
+  "crc": "1635b9d437da6945"
+ },
+ {
+  "file": "SUPTDAT/STAFF/KOJINN_A.TIM",
+  "tim": 0,
+  "xywh": [
+   2,
+   38,
+   116,
+   14
+  ],
+  "en": "Masatsugu Kunimori",
+  "advance": 107,
+  "fontSize": 12,
+  "ink": [
+   7,
+   39,
+   106,
+   11
+  ],
+  "id": "KOJINN_A-0-2-38",
+  "crc": "d71c5d27c5baef4a"
+ },
+ {
+  "file": "SUPTDAT/STAFF/KOJINN_A.TIM",
+  "tim": 0,
+  "xywh": [
+   2,
+   56,
+   116,
+   14
+  ],
+  "en": "K. '86' Takahashi",
+  "advance": 97,
+  "fontSize": 12,
+  "ink": [
+   12,
+   58,
+   96,
+   9
+  ],
+  "id": "KOJINN_A-0-2-56",
+  "crc": "f28bb4d242aa82d4"
+ },
+ {
+  "file": "SUPTDAT/STAFF/KOJINN_A.TIM",
+  "tim": 0,
+  "xywh": [
+   2,
+   74,
+   116,
+   14
+  ],
+  "en": "Ho-chan",
+  "advance": 43,
+  "fontSize": 12,
+  "ink": [
+   39,
+   76,
+   42,
+   9
+  ],
+  "id": "KOJINN_A-0-2-74",
+  "crc": "82a5c7d588fb0a57"
+ },
+ {
+  "file": "SUPTDAT/STAFF/KOJINN_A.TIM",
+  "tim": 0,
+  "xywh": [
+   2,
+   92,
+   116,
+   14
+  ],
+  "en": "YOU_MAT",
+  "advance": 53,
+  "fontSize": 12,
+  "ink": [
+   34,
+   93,
+   52,
+   11
+  ],
+  "id": "KOJINN_A-0-2-92",
+  "crc": "a48883f99935f1de"
+ },
+ {
+  "file": "SUPTDAT/STAFF/KOJINN_A.TIM",
+  "tim": 0,
+  "xywh": [
+   2,
+   110,
+   116,
+   14
+  ],
+  "en": "Hiroyuki Wada",
+  "advance": 78,
+  "fontSize": 12,
+  "ink": [
+   21,
+   111,
+   77,
+   11
+  ],
+  "id": "KOJINN_A-0-2-110",
+  "crc": "5964ccae52051feb"
+ },
+ {
+  "file": "SUPTDAT/STAFF/KOJINN_A.TIM",
+  "tim": 0,
+  "xywh": [
+   2,
+   128,
+   116,
+   14
+  ],
+  "en": "Carlos Horinouchi",
+  "advance": 96,
+  "fontSize": 12,
+  "ink": [
+   12,
+   130,
+   95,
+   9
+  ],
+  "id": "KOJINN_A-0-2-128",
+  "crc": "9c5abb11abe2d314"
+ },
+ {
+  "file": "SUPTDAT/STAFF/KOJINN_A.TIM",
+  "tim": 0,
+  "xywh": [
+   2,
+   146,
+   116,
+   14
+  ],
+  "en": "Fastest Hirao",
+  "advance": 75,
+  "fontSize": 12,
+  "ink": [
+   23,
+   148,
+   74,
+   9
+  ],
+  "id": "KOJINN_A-0-2-146",
+  "crc": "168fdfcb6e028284"
+ },
+ {
+  "file": "SUPTDAT/STAFF/KOJINN_A.TIM",
+  "tim": 0,
+  "xywh": [
+   2,
+   164,
+   116,
+   14
+  ],
+  "en": "Super Sakain?",
+  "advance": 77,
+  "fontSize": 12,
+  "ink": [
+   22,
+   165,
+   76,
+   11
+  ],
+  "id": "KOJINN_A-0-2-164",
+  "crc": "f6622ccda0c721cc"
+ },
+ {
+  "file": "SUPTDAT/STAFF/KOJINN_A.TIM",
+  "tim": 0,
+  "xywh": [
+   2,
+   182,
+   116,
+   14
+  ],
+  "en": "Megumi Enomoto",
+  "advance": 88,
+  "fontSize": 12,
+  "ink": [
+   16,
+   183,
+   87,
+   11
+  ],
+  "id": "KOJINN_A-0-2-182",
+  "crc": "b325489bc2d53eb3"
+ },
+ {
+  "file": "SUPTDAT/STAFF/KOJINN_A.TIM",
+  "tim": 0,
+  "xywh": [
+   2,
+   200,
+   116,
+   14
+  ],
+  "en": "Takeshi Shimoyama",
+  "advance": 105,
+  "fontSize": 12,
+  "ink": [
+   8,
+   201,
+   104,
+   11
+  ],
+  "id": "KOJINN_A-0-2-200",
+  "crc": "c8d2581b558886ad"
+ },
+ {
+  "file": "SUPTDAT/STAFF/KOJINN_A.TIM",
+  "tim": 0,
+  "xywh": [
+   2,
+   218,
+   116,
+   14
+  ],
+  "en": "Tsukalien 3",
+  "advance": 64,
+  "fontSize": 12,
+  "ink": [
+   28,
+   220,
+   63,
+   9
+  ],
+  "id": "KOJINN_A-0-2-218",
+  "crc": "177c600344cf1e27"
+ },
+ {
+  "file": "SUPTDAT/STAFF/KOJINN_A.TIM",
+  "tim": 0,
+  "xywh": [
+   2,
+   236,
+   116,
+   14
+  ],
+  "en": "Eiji Tazato",
+  "advance": 62,
+  "fontSize": 12,
+  "ink": [
+   29,
+   237,
+   61,
+   11
+  ],
+  "id": "KOJINN_A-0-2-236",
+  "crc": "23d578b9d2b9413c"
+ },
+ {
+  "file": "SUPTDAT/STAFF/KOJINN_B.TIM",
+  "tim": 0,
+  "xywh": [
+   2,
+   2,
+   116,
+   14
+  ],
+  "en": "H.OHMORI",
+  "advance": 53,
+  "fontSize": 12,
+  "ink": [
+   34,
+   4,
+   52,
+   9
+  ],
+  "id": "KOJINN_B-0-2-2",
+  "crc": "b6912458430807ae"
+ },
+ {
+  "file": "SUPTDAT/STAFF/KOJINN_B.TIM",
+  "tim": 0,
+  "xywh": [
+   2,
+   20,
+   116,
+   14
+  ],
+  "en": "Newlywed Okuda",
+  "advance": 89,
+  "fontSize": 12,
+  "ink": [
+   16,
+   21,
+   88,
+   11
+  ],
+  "id": "KOJINN_B-0-2-20",
+  "crc": "fd47303ac5e2eddf"
+ },
+ {
+  "file": "SUPTDAT/STAFF/KOJINN_B.TIM",
+  "tim": 0,
+  "xywh": [
+   2,
+   38,
+   116,
+   14
+  ],
+  "en": "Miho Nakabayashi",
+  "advance": 95,
+  "fontSize": 12,
+  "ink": [
+   13,
+   39,
+   94,
+   11
+  ],
+  "id": "KOJINN_B-0-2-38",
+  "crc": "9ae972cb9e2b2c5c"
+ },
+ {
+  "file": "SUPTDAT/STAFF/KOJINN_B.TIM",
+  "tim": 0,
+  "xywh": [
+   2,
+   56,
+   116,
+   14
+  ],
+  "en": "Ryanta Robao",
+  "advance": 73,
+  "fontSize": 12,
+  "ink": [
+   24,
+   57,
+   72,
+   11
+  ],
+  "id": "KOJINN_B-0-2-56",
+  "crc": "058d79610ae01a31"
+ },
+ {
+  "file": "SUPTDAT/STAFF/KOJINN_B.TIM",
+  "tim": 0,
+  "xywh": [
+   2,
+   74,
+   116,
+   14
+  ],
+  "en": "AMIGO",
+  "advance": 35,
+  "fontSize": 12,
+  "ink": [
+   43,
+   76,
+   34,
+   9
+  ],
+  "id": "KOJINN_B-0-2-74",
+  "crc": "3edd8979f5588929"
+ },
+ {
+  "file": "SUPTDAT/STAFF/KOJINN_B.TIM",
+  "tim": 0,
+  "xywh": [
+   2,
+   92,
+   116,
+   14
+  ],
+  "en": "Masakatsu Maekawa",
+  "advance": 107,
+  "fontSize": 12,
+  "ink": [
+   7,
+   94,
+   106,
+   9
+  ],
+  "id": "KOJINN_B-0-2-92",
+  "crc": "ad86e86139f1671d"
+ },
+ {
+  "file": "SUPTDAT/STAFF/KOJINN_B.TIM",
+  "tim": 0,
+  "xywh": [
+   2,
+   110,
+   116,
+   14
+  ],
+  "en": "Hiroji Kobayashi",
+  "advance": 89,
+  "fontSize": 12,
+  "ink": [
+   16,
+   111,
+   88,
+   11
+  ],
+  "id": "KOJINN_B-0-2-110",
+  "crc": "97573984b9df00bf"
+ },
+ {
+  "file": "SUPTDAT/STAFF/KOJINN_B.TIM",
+  "tim": 0,
+  "xywh": [
+   2,
+   128,
+   116,
+   14
+  ],
+  "en": "Mariko Sakamoto",
+  "advance": 91,
+  "fontSize": 12,
+  "ink": [
+   15,
+   130,
+   90,
+   9
+  ],
+  "id": "KOJINN_B-0-2-128",
+  "crc": "96363cda83d46a6a"
+ },
+ {
+  "file": "SUPTDAT/STAFF/KOJINN_B.TIM",
+  "tim": 0,
+  "xywh": [
+   2,
+   146,
+   116,
+   14
+  ],
+  "en": "Masahiko Noguchi",
+  "advance": 95,
+  "fontSize": 12,
+  "ink": [
+   13,
+   147,
+   94,
+   11
+  ],
+  "id": "KOJINN_B-0-2-146",
+  "crc": "e63016629480fa17"
+ },
+ {
+  "file": "SUPTDAT/STAFF/KOJINN_B.TIM",
+  "tim": 0,
+  "xywh": [
+   2,
+   164,
+   116,
+   14
+  ],
+  "en": "Masahiro Matsumoto",
+  "advance": 109,
+  "fontSize": 12,
+  "ink": [
+   6,
+   166,
+   108,
+   9
+  ],
+  "id": "KOJINN_B-0-2-164",
+  "crc": "8dd7c6da5435cf65"
+ },
+ {
+  "file": "SUPTDAT/STAFF/KOJINN_B.TIM",
+  "tim": 0,
+  "xywh": [
+   2,
+   182,
+   116,
+   14
+  ],
+  "en": "Gekidan G-Keikaku",
+  "advance": 101,
+  "fontSize": 12,
+  "ink": [
+   10,
+   184,
+   100,
+   9
+  ],
+  "id": "KOJINN_B-0-2-182",
+  "crc": "f19b172314eebfc0"
+ },
+ {
+  "file": "SUPTDAT/STAFF/KOJINN_B.TIM",
+  "tim": 0,
+  "xywh": [
+   2,
+   200,
+   116,
+   14
+  ],
+  "en": "Music Worx Inc.",
+  "advance": 89,
+  "fontSize": 12,
+  "ink": [
+   16,
+   202,
+   87,
+   9
+  ],
+  "id": "KOJINN_B-0-2-200",
+  "crc": "1e94d70162a1d701"
+ },
+ {
+  "file": "SUPTDAT/STAFF/KOJINN_B.TIM",
+  "tim": 0,
+  "xywh": [
+   2,
+   218,
+   116,
+   14
+  ],
+  "en": "Sgt. Mew Mew",
+  "advance": 78,
+  "fontSize": 12,
+  "ink": [
+   21,
+   219,
+   77,
+   11
+  ],
+  "id": "KOJINN_B-0-2-218",
+  "crc": "1c9e3f506bc966da"
+ },
+ {
+  "file": "SUPTDAT/STAFF/KOJINN_B.TIM",
+  "tim": 0,
+  "xywh": [
+   2,
+   236,
+   116,
+   14
+  ],
+  "en": "A.S.D. Kobayashi",
+  "advance": 93,
+  "fontSize": 12,
+  "ink": [
+   14,
+   237,
+   92,
+   11
+  ],
+  "id": "KOJINN_B-0-2-236",
+  "crc": "6ae25a7fd3144c9a"
+ },
+ {
+  "file": "SUPTDAT/STAFF/KOJINN_C.TIM",
+  "tim": 0,
+  "xywh": [
+   2,
+   2,
+   116,
+   14
+  ],
+  "en": "Yoshiko-chan",
+  "advance": 72,
+  "fontSize": 12,
+  "ink": [
+   24,
+   4,
+   71,
+   9
+  ],
+  "id": "KOJINN_C-0-2-2",
+  "crc": "54d4b3b397b7c82f"
+ },
+ {
+  "file": "SUPTDAT/STAFF/KOJINN_C.TIM",
+  "tim": 0,
+  "xywh": [
+   122,
+   2,
+   116,
+   14
+  ],
+  "en": "E88-100 Gero-chan",
+  "advance": 103,
+  "fontSize": 12,
+  "ink": [
+   129,
+   4,
+   102,
+   9
+  ],
+  "id": "KOJINN_C-0-122-2",
+  "crc": "8ad055b0639cebc4"
+ },
+ {
+  "file": "SUPTDAT/STAFF/KOJINN_D.TIM",
+  "tim": 0,
+  "xywh": [
+   2,
+   2,
+   116,
+   14
+  ],
+  "en": "Armageddoi",
+  "advance": 61,
+  "fontSize": 12,
+  "ink": [
+   30,
+   3,
+   60,
+   11
+  ],
+  "id": "KOJINN_D-0-2-2",
+  "crc": "2c5251589f355754"
+ },
+ {
+  "file": "SUPTDAT/TITLE/CNFGTXT2.TIM",
+  "tim": 0,
+  "xywh": [
+   1,
+   1,
+   110,
+   30
+  ],
+  "en": "LOAD GAME",
+  "advance": 54,
+  "fontSize": 10,
+  "ink": [
+   2,
+   8,
+   106,
+   14
+  ],
+  "id": "CNFGTXT2-0-1-1",
+  "crc": "b4b6d28cc112ebda"
+ },
+ {
+  "file": "SUPTDAT/TITLE/CNFGTXT2.TIM",
+  "tim": 0,
+  "xywh": [
+   1,
+   33,
+   110,
+   30
+  ],
+  "en": "Use this file?",
+  "advance": 77,
+  "fontSize": 12,
+  "ink": [
+   17,
+   43,
+   76,
+   9
+  ],
+  "id": "CNFGTXT2-0-1-33",
+  "crc": "ad4ac23cc9f8bacb"
+ },
+ {
+  "file": "SUPTDAT/TITLE/CONFGTXT.TIM",
+  "tim": 0,
+  "xywh": [
+   2,
+   10,
+   115,
+   20
+  ],
+  "en": "Mono",
+  "advance": 30,
+  "fontSize": 12,
+  "ink": [
+   44,
+   15,
+   29,
+   9
+  ],
+  "id": "CONFGTXT-0-2-10",
+  "crc": "d6cf71131a40db03"
+ },
+ {
+  "file": "SUPTDAT/TITLE/CONFGTXT.TIM",
+  "tim": 0,
+  "xywh": [
+   2,
+   34,
+   115,
+   20
+  ],
+  "en": "Sound Test",
+  "advance": 72,
+  "fontSize": 12,
+  "ink": [
+   23,
+   39,
+   71,
+   9
+  ],
+  "id": "CONFGTXT-0-2-34",
+  "crc": "d391a25fd2a334b0"
+ },
+ {
+  "file": "SUPTDAT/TITLE/CONFGTXT.TIM",
+  "tim": 0,
+  "xywh": [
+   2,
+   58,
+   115,
+   20
+  ],
+  "en": "Stereo",
+  "advance": 41,
+  "fontSize": 12,
+  "ink": [
+   39,
+   63,
+   40,
+   9
+  ],
+  "id": "CONFGTXT-0-2-58",
+  "crc": "9c58aeaad6657add"
+ },
+ {
+  "file": "SUPTDAT/TITLE/CONFGTXT.TIM",
+  "tim": 0,
+  "xywh": [
+   2,
+   82,
+   99,
+   20
+  ],
+  "en": "Controls",
+  "advance": 53,
+  "fontSize": 12,
+  "ink": [
+   25,
+   87,
+   52,
+   9
+  ],
+  "id": "CONFGTXT-0-2-82",
+  "crc": "51762d217b7eff9e"
+ },
+ {
+  "file": "SUPTDAT/TITLE/CONFGTXT.TIM",
+  "tim": 0,
+  "xywh": [
+   122,
+   34,
+   115,
+   20
+  ],
+  "en": "Controls",
+  "advance": 53,
+  "fontSize": 12,
+  "ink": [
+   153,
+   39,
+   52,
+   9
+  ],
+  "id": "CONFGTXT-0-122-34",
+  "crc": "812e6e172e04722c"
+ },
+ {
+  "file": "SUPTDAT/TITLE/CONFGTXT.TIM",
+  "tim": 0,
+  "xywh": [
+   122,
+   58,
+   115,
+   20
+  ],
+  "en": "Data Room",
+  "advance": 66,
+  "fontSize": 12,
+  "ink": [
+   146,
+   63,
+   65,
+   9
+  ],
+  "id": "CONFGTXT-0-122-58",
+  "crc": "e86934609c504347"
+ },
+ {
+  "file": "SUPTDAT/TITLE/CONFGTXT.TIM",
+  "tim": 0,
+  "xywh": [
+   33,
+   121,
+   70,
+   14
+  ],
+  "en": "Strafe L",
+  "advance": 46,
+  "fontSize": 12,
+  "ink": [
+   45,
+   123,
+   45,
+   9
+  ],
+  "id": "CONFGTXT-0-33-121",
+  "crc": "8043c299bdbf75a9"
+ },
+ {
+  "file": "SUPTDAT/TITLE/CONFGTXT.TIM",
+  "tim": 0,
+  "xywh": [
+   103,
+   121,
+   72,
+   14
+  ],
+  "en": "Strafe R",
+  "advance": 47,
+  "fontSize": 12,
+  "ink": [
+   116,
+   123,
+   46,
+   9
+  ],
+  "id": "CONFGTXT-0-103-121",
+  "crc": "f1ac5f76a004fa17"
+ },
+ {
+  "file": "SUPTDAT/TITLE/CONFGTXT.TIM",
+  "tim": 0,
+  "xywh": [
+   33,
+   137,
+   70,
+   14
+  ],
+  "en": "Menu",
+  "advance": 26,
+  "fontSize": 12,
+  "ink": [
+   55,
+   139,
+   25,
+   9
+  ],
+  "id": "CONFGTXT-0-33-137",
+  "crc": "6355c310068415be"
+ },
+ {
+  "file": "SUPTDAT/TITLE/CONFGTXT.TIM",
+  "tim": 0,
+  "xywh": [
+   108,
+   137,
+   60,
+   14
+  ],
+  "en": "Pause",
+  "advance": 31,
+  "fontSize": 12,
+  "ink": [
+   123,
+   139,
+   30,
+   9
+  ],
+  "id": "CONFGTXT-0-108-137",
+  "crc": "b8095d18af04b7fe"
+ },
+ {
+  "file": "SUPTDAT/TITLE/CONFGTXT.TIM",
+  "tim": 0,
+  "xywh": [
+   175,
+   137,
+   41,
+   14
+  ],
+  "en": "Dash",
+  "advance": 25,
+  "fontSize": 12,
+  "ink": [
+   183,
+   139,
+   24,
+   9
+  ],
+  "id": "CONFGTXT-0-175-137",
+  "crc": "b302f67bcd6241b4"
+ },
+ {
+  "file": "SUPTDAT/TITLE/CONFGTXT.TIM",
+  "tim": 0,
+  "xywh": [
+   33,
+   153,
+   70,
+   14
+  ],
+  "en": "Move",
+  "advance": 26,
+  "fontSize": 12,
+  "ink": [
+   55,
+   155,
+   25,
+   9
+  ],
+  "id": "CONFGTXT-0-33-153",
+  "crc": "09e73257bffa64a1"
+ },
+ {
+  "file": "SUPTDAT/TITLE/CONFGTXT.TIM",
+  "tim": 0,
+  "xywh": [
+   108,
+   153,
+   60,
+   14
+  ],
+  "en": "Fire",
+  "advance": 22,
+  "fontSize": 12,
+  "ink": [
+   127,
+   155,
+   21,
+   9
+  ],
+  "id": "CONFGTXT-0-108-153",
+  "crc": "5868aaeb7ce65046"
+ },
+ {
+  "file": "SUPTDAT/TITLE/CONFGTXT.TIM",
+  "tim": 0,
+  "xywh": [
+   175,
+   153,
+   41,
+   14
+  ],
+  "en": "Turn",
+  "advance": 25,
+  "fontSize": 12,
+  "ink": [
+   183,
+   155,
+   24,
+   9
+  ],
+  "id": "CONFGTXT-0-175-153",
+  "crc": "c7362f7bf596fae1"
+ },
+ {
+  "file": "SUPTDAT/TITLE/CONFGTXT.TIM",
+  "tim": 0,
+  "xywh": [
+   33,
+   169,
+   70,
+   14
+  ],
+  "en": "Weapons",
+  "advance": 46,
+  "fontSize": 12,
+  "ink": [
+   45,
+   170,
+   45,
+   11
+  ],
+  "id": "CONFGTXT-0-33-169",
+  "crc": "bca5c2eafb2c77a6"
+ },
+ {
+  "file": "SUPTDAT/TITLE/CONFGTXT.TIM",
+  "tim": 0,
+  "xywh": [
+   108,
+   169,
+   60,
+   14
+  ],
+  "en": "Check",
+  "advance": 31,
+  "fontSize": 12,
+  "ink": [
+   123,
+   171,
+   30,
+   9
+  ],
+  "id": "CONFGTXT-0-108-169",
+  "crc": "c21e7b6797743e3a"
+ },
+ {
+  "file": "SUPTDAT/TITLE/DATA_CHK.TIM",
+  "tim": 0,
+  "xywh": [
+   2,
+   2,
+   82,
+   16
+  ],
+  "en": "Floors",
+  "advance": 40,
+  "fontSize": 12,
+  "ink": [
+   3,
+   5,
+   39,
+   9
+  ],
+  "id": "DATA_CHK-0-2-2",
+  "crc": "2a54289a2faf7786"
+ },
+ {
+  "file": "SUPTDAT/TITLE/DATA_CHK.TIM",
+  "tim": 0,
+  "xywh": [
+   2,
+   22,
+   82,
+   16
+  ],
+  "en": "Time",
+  "advance": 30,
+  "fontSize": 12,
+  "ink": [
+   3,
+   25,
+   29,
+   9
+  ],
+  "id": "DATA_CHK-0-2-22",
+  "crc": "1c358442aa476039"
+ },
+ {
+  "file": "SUPTDAT/TITLE/DATA_CHK.TIM",
+  "tim": 0,
+  "xywh": [
+   2,
+   42,
+   82,
+   16
+  ],
+  "en": "Continues",
+  "advance": 61,
+  "fontSize": 12,
+  "ink": [
+   3,
+   45,
+   60,
+   9
+  ],
+  "id": "DATA_CHK-0-2-42",
+  "crc": "21b403eb3c426a95"
+ },
+ {
+  "file": "SUPTDAT/TITLE/DATA_CHK.TIM",
+  "tim": 0,
+  "xywh": [
+   2,
+   62,
+   82,
+   16
+  ],
+  "en": "Progress",
+  "advance": 55,
+  "fontSize": 12,
+  "ink": [
+   3,
+   64,
+   54,
+   11
+  ],
+  "id": "DATA_CHK-0-2-62",
+  "crc": "4cd0cacf95926b1b"
+ },
+ {
+  "file": "SUPTDAT/TITLE/DATA_CHK.TIM",
+  "tim": 0,
+  "xywh": [
+   2,
+   82,
+   82,
+   16
+  ],
+  "en": "Kills",
+  "advance": 30,
+  "fontSize": 12,
+  "ink": [
+   3,
+   85,
+   29,
+   9
+  ],
+  "id": "DATA_CHK-0-2-82",
+  "crc": "bf93c42f294a2d88"
+ },
+ {
+  "file": "SUPTDAT/TITLE/DATA_CHK.TIM",
+  "tim": 0,
+  "xywh": [
+   2,
+   102,
+   82,
+   16
+  ],
+  "en": "Health",
+  "advance": 40,
+  "fontSize": 12,
+  "ink": [
+   3,
+   105,
+   39,
+   9
+  ],
+  "id": "DATA_CHK-0-2-102",
+  "crc": "248bcf875bde38b1"
+ },
+ {
+  "file": "SUPTDAT/TITLE/DATA_CHK.TIM",
+  "tim": 0,
+  "xywh": [
+   2,
+   122,
+   82,
+   16
+  ],
+  "en": "Shots",
+  "advance": 35,
+  "fontSize": 12,
+  "ink": [
+   3,
+   125,
+   34,
+   9
+  ],
+  "id": "DATA_CHK-0-2-122",
+  "crc": "49dac150bec5fff0"
+ },
+ {
+  "file": "SUPTDAT/TITLE/DATA_CHK.TIM",
+  "tim": 0,
+  "xywh": [
+   2,
+   142,
+   82,
+   16
+  ],
+  "en": "Handgun",
+  "advance": 50,
+  "fontSize": 12,
+  "ink": [
+   3,
+   144,
+   49,
+   11
+  ],
+  "id": "DATA_CHK-0-2-142",
+  "crc": "85cf07b2c9c9b4c6"
+ },
+ {
+  "file": "SUPTDAT/TITLE/DATA_CHK.TIM",
+  "tim": 0,
+  "xywh": [
+   130,
+   2,
+   82,
+   16
+  ],
+  "en": "MG ammo",
+  "advance": 56,
+  "fontSize": 12,
+  "ink": [
+   131,
+   5,
+   55,
+   9
+  ],
+  "id": "DATA_CHK-0-130-2",
+  "crc": "4f6b4dc060897774"
+ },
+ {
+  "file": "SUPTDAT/TITLE/DATA_CHK.TIM",
+  "tim": 0,
+  "xywh": [
+   130,
+   22,
+   82,
+   16
+  ],
+  "en": "Shells",
+  "advance": 39,
+  "fontSize": 12,
+  "ink": [
+   131,
+   25,
+   38,
+   9
+  ],
+  "id": "DATA_CHK-0-130-22",
+  "crc": "9e3af2128a5a7265"
+ },
+ {
+  "file": "SUPTDAT/TITLE/DATA_CHK.TIM",
+  "tim": 0,
+  "xywh": [
+   130,
+   42,
+   82,
+   16
+  ],
+  "en": "Stun ammo",
+  "advance": 67,
+  "fontSize": 12,
+  "ink": [
+   131,
+   45,
+   66,
+   9
+  ],
+  "id": "DATA_CHK-0-130-42",
+  "crc": "79bb949c2dc17966"
+ },
+ {
+  "file": "SUPTDAT/TITLE/DATA_CHK.TIM",
+  "tim": 0,
+  "xywh": [
+   130,
+   62,
+   82,
+   16
+  ],
+  "en": "Rockets",
+  "advance": 49,
+  "fontSize": 12,
+  "ink": [
+   131,
+   65,
+   48,
+   9
+  ],
+  "id": "DATA_CHK-0-130-62",
+  "crc": "f283dda5fad9a681"
+ },
+ {
+  "file": "SUPTDAT/TITLE/DATA_CHK.TIM",
+  "tim": 0,
+  "xywh": [
+   130,
+   82,
+   82,
+   16
+  ],
+  "en": "Launcher",
+  "advance": 55,
+  "fontSize": 12,
+  "ink": [
+   131,
+   85,
+   54,
+   9
+  ],
+  "id": "DATA_CHK-0-130-82",
+  "crc": "af4713540b1e6eb6"
+ },
+ {
+  "file": "SUPTDAT/TITLE/DATA_CHK.TIM",
+  "tim": 0,
+  "xywh": [
+   130,
+   102,
+   82,
+   16
+  ],
+  "en": "Grenades",
+  "advance": 56,
+  "fontSize": 12,
+  "ink": [
+   131,
+   105,
+   55,
+   9
+  ],
+  "id": "DATA_CHK-0-130-102",
+  "crc": "219f0ce28255379a"
+ },
+ {
+  "file": "SUPTDAT/TITLE/DATA_CHK.TIM",
+  "tim": 0,
+  "xywh": [
+   130,
+   122,
+   82,
+   16
+  ],
+  "en": "Hits taken",
+  "advance": 67,
+  "fontSize": 12,
+  "ink": [
+   131,
+   125,
+   66,
+   9
+  ],
+  "id": "DATA_CHK-0-130-122",
+  "crc": "8a35d8f2237aca32"
+ },
+ {
+  "file": "SUPTDAT/TITLE/DATA_CHK.TIM",
+  "tim": 0,
+  "xywh": [
+   130,
+   142,
+   82,
+   16
+  ],
+  "en": "Accuracy",
+  "advance": 57,
+  "fontSize": 12,
+  "ink": [
+   131,
+   144,
+   56,
+   11
+  ],
+  "id": "DATA_CHK-0-130-142",
+  "crc": "0788d9073d34ba90"
+ },
+ {
+  "file": "SUPTDAT/TITLE/KANRYOU.TIM",
+  "tim": 0,
+  "xywh": [
+   1,
+   1,
+   110,
+   30
+  ],
+  "en": "SAVED",
+  "advance": 30,
+  "fontSize": 10,
+  "ink": [
+   26,
+   8,
+   58,
+   14
+  ],
+  "id": "KANRYOU-0-1-1",
+  "crc": "af5a38f11ef0e604"
+ },
+ {
+  "file": "SUPTDAT/TITLE/LOGO2_OK.TIM",
+  "tim": 0,
+  "xywh": [
+   1,
+   1,
+   110,
+   29
+  ],
+  "en": "NEW GAME",
+  "advance": 51,
+  "fontSize": 10,
+  "ink": [
+   5,
+   8,
+   100,
+   14
+  ],
+  "id": "LOGO2_OK-0-1-1",
+  "crc": "f9dfcb06fabdafee"
+ },
+ {
+  "file": "SUPTDAT/TITLE/LOGO2_OK.TIM",
+  "tim": 0,
+  "xywh": [
+   1,
+   33,
+   110,
+   29
+  ],
+  "en": "LOAD GAME",
+  "advance": 54,
+  "fontSize": 10,
+  "ink": [
+   2,
+   40,
+   106,
+   14
+  ],
+  "id": "LOGO2_OK-0-1-33",
+  "crc": "b362fdf15da3998f"
+ },
+ {
+  "file": "SUPTDAT/TITLE/LOGO2_OK.TIM",
+  "tim": 0,
+  "xywh": [
+   113,
+   1,
+   110,
+   29
+  ],
+  "en": "OPTIONS",
+  "advance": 40,
+  "fontSize": 10,
+  "ink": [
+   128,
+   8,
+   78,
+   14
+  ],
+  "id": "LOGO2_OK-0-113-1",
+  "crc": "2ff775d8cf1706a3"
+ },
+ {
+  "file": "SUPTDAT/TITLE/S_L_KAIC.TIM",
+  "tim": 0,
+  "xywh": [
+   0,
+   0,
+   48,
+   16
+  ],
+  "en": "Chair",
+  "advance": 28,
+  "fontSize": 12,
+  "ink": [
+   10,
+   3,
+   27,
+   9
+  ],
+  "id": "S_L_KAIC-0-0-0",
+  "crc": "7bb7a312e510c17d"
+ },
+ {
+  "file": "SUPTDAT/TITLE/S_L_KAZU.TIM",
+  "tim": 0,
+  "xywh": [
+   0,
+   16,
+   48,
+   16
+  ],
+  "en": "Hotel",
+  "advance": 28,
+  "fontSize": 12,
+  "ink": [
+   10,
+   19,
+   27,
+   9
+  ],
+  "id": "S_L_KAZU-0-0-16",
+  "crc": "722197443c62999d"
+ },
+ {
+  "file": "SUPTDAT/TITLE/S_L_KAZU.TIM",
+  "tim": 0,
+  "xywh": [
+   48,
+   16,
+   48,
+   16
+  ],
+  "en": "Power",
+  "advance": 32,
+  "fontSize": 12,
+  "ink": [
+   56,
+   19,
+   31,
+   9
+  ],
+  "id": "S_L_KAZU-0-48-16",
+  "crc": "649328df9faaefad"
+ },
+ {
+  "file": "SUPTDAT/TITLE/S_L_KAZU.TIM",
+  "tim": 0,
+  "xywh": [
+   0,
+   32,
+   48,
+   16
+  ],
+  "en": "Lab",
+  "advance": 18,
+  "fontSize": 12,
+  "ink": [
+   15,
+   35,
+   17,
+   9
+  ],
+  "id": "S_L_KAZU-0-0-32",
+  "crc": "52012e2307c1f8c0"
+ },
+ {
+  "file": "SUPTDAT/TITLE/S_L_KAZU.TIM",
+  "tim": 0,
+  "xywh": [
+   48,
+   32,
+   48,
+   16
+  ],
+  "en": "Garage",
+  "advance": 36,
+  "fontSize": 12,
+  "ink": [
+   54,
+   34,
+   35,
+   11
+  ],
+  "id": "S_L_KAZU-0-48-32",
+  "crc": "d1ac0cbcf9ab94c4"
+ },
+ {
+  "file": "SUPTDAT/TITLE/S_L_KAZU.TIM",
+  "tim": 0,
+  "xywh": [
+   0,
+   48,
+   96,
+   8
+  ],
+  "en": "Office",
+  "advance": 30,
+  "fontSize": 10,
+  "ink": [
+   1,
+   48,
+   29,
+   7
+  ],
+  "id": "S_L_KAZU-0-0-48",
+  "crc": "d69f8d586529cb68"
+ },
+ {
+  "file": "SUPTDAT/VIS31/BIL_PNE1.TIM",
+  "tim": 0,
+  "xywh": [
+   106,
+   16,
+   65,
+   14
+  ],
+  "en": "OFFICE",
+  "advance": 46,
+  "fontSize": 12,
+  "ink": [
+   107,
+   18,
+   45,
+   9
+  ],
+  "id": "BIL_PNE1-0-106-16",
+  "crc": "9d29c00cb22d9204"
+ },
+ {
+  "file": "SUPTDAT/VIS31/BIL_PNE2.TIM",
+  "tim": 0,
+  "xywh": [
+   106,
+   16,
+   65,
+   14
+  ],
+  "en": "OFFICE",
+  "advance": 46,
+  "fontSize": 12,
+  "ink": [
+   107,
+   18,
+   45,
+   9
+  ],
+  "id": "BIL_PNE2-0-106-16",
+  "crc": "9d29c00cb22d9204"
+ }
+]

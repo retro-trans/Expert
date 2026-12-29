@@ -1,0 +1,129 @@
+{
+ "title": [
+  "NEW GAME",
+  "LOAD GAME",
+  "OPTIONS"
+ ],
+ "settings": [
+  "Mono",
+  "Sound Test",
+  "Stereo",
+  "Controls",
+  "Controls",
+  "Data Room"
+ ],
+ "bindings": [
+  "Strafe L",
+  "Strafe R",
+  "Menu",
+  "Pause",
+  "Dash",
+  "Move",
+  "Fire",
+  "Turn",
+  "Weapons",
+  "Check"
+ ],
+ "results": [
+  [
+   "Floors",
+   "Time",
+   "Continues",
+   "Progress",
+   "Kills",
+   "Health",
+   "Shots",
+   "Handgun"
+  ],
+  [
+   "MG ammo",
+   "Shells",
+   "Stun ammo",
+   "Rockets",
+   "Launcher",
+   "Grenades",
+   "Hits taken",
+   "Accuracy"
+  ]
+ ],
+ "places": [
+  "Hotel",
+  "Power",
+  "Lab",
+  "Garage",
+  "Office",
+  "Chair"
+ ],
+ "save": [
+  "SAVING",
+  "Use this file?",
+  "SAVED",
+  "SAVE GAME",
+  "LOAD GAME",
+  "{ OK     } Exit",
+  "Up/Down: Select    { OK    } Exit"
+ ],
+ "bomb": [
+  "TRIES",
+  "CHECK",
+  "DISARMED",
+  "RAT",
+  "BOAR",
+  "HORSE"
+ ],
+ "roles": [
+  "Lead Code",
+  "Programming",
+  "Art Design",
+  "Map Design",
+  "Enemies",
+  "Subscreen",
+  "Graphics",
+  "Movies",
+  "Sound",
+  "Voice Cast",
+  "Publicity",
+  "Planning"
+ ],
+ "staff": [
+  [
+   "Cosworth Murakami",
+   "Hiroyuki Kumamoto",
+   "Masatsugu Kunimori",
+   "K. '86' Takahashi",
+   "Ho-chan",
+   "YOU_MAT",
+   "Hiroyuki Wada",
+   "Carlos Horinouchi",
+   "Fastest Hirao",
+   "Super Sakain?",
+   "Megumi Enomoto",
+   "Takeshi Shimoyama",
+   "Tsukalien 3",
+   "Eiji Tazato"
+  ],
+  [
+   "H.OHMORI",
+   "Newlywed Okuda",
+   "Miho Nakabayashi",
+   "Ryanta Robao",
+   "AMIGO",
+   "Masakatsu Maekawa",
+   "Hiroji Kobayashi",
+   "Mariko Sakamoto",
+   "Masahiko Noguchi",
+   "Masahiro Matsumoto",
+   "Gekidan G-Keikaku",
+   "Music Worx Inc.",
+   "Sgt. Mew Mew",
+   "A.S.D. Kobayashi"
+  ],
+  [
+   "Yoshiko-chan",
+   "E88-100 Gero-chan"
+  ],
+  [
+   "Armageddoi"
+  ]
+ ]
+}
