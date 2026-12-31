@@ -13,7 +13,7 @@ from font import width
 from renderer import install
 from source import base, fs, raw, read, rows
 
-VERSION = "0.1.3"
+VERSION = "0.8.0"
 SRC = "0862a573cd43a61d83024027b1f36d9ef240ab64e5e6ed3a7d2a7192b75f84f7"
 OUT = Path("work/output")
 NAME = "Expert (English) v" + VERSION

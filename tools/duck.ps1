@@ -24,7 +24,7 @@ if ($Actions[0] -eq 'start') {
     foreach ($line in 'Backend = Null','OutputMuted = true','OutputVolume = 0','FastForwardVolume = 0') {
         if (-not $cfg.Contains($line)) {throw "Check audio setting $line"}
     }
-    $Actions=@('start','--debug',(Resolve-Path "$PSScriptRoot\..\work\output\Expert (English) v0.1.3.cue").Path)
+    $Actions=@('start','--debug',(Resolve-Path "$PSScriptRoot\..\work\output\Expert (English) v0.8.0.cue").Path)
 }
 if (-not $env:EXPERT_GDB_PORT) {$env:EXPERT_GDB_PORT='24681'}
 py -3.11 -c "import os,sys,runpy;sys.path.insert(0,sys.argv.pop(1));import debugger;debugger.PORT=int(os.environ['EXPERT_GDB_PORT']);runpy.run_module('duck',run_name='__main__')" $root @Actions

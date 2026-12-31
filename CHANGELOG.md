@@ -1,5 +1,10 @@
 # Change log
 
+## 0.8.0 • First public English release
+
+- Packaged the English patch for the Japanese PlayStation disc SLPS-00342 with an English CUE, font licenses, checksums and installation instructions for Retro Trans Automatic and xdelta3.
+- Kept the translated Track 01 and patch identical to the 0.1.3 Fusion Pixel build. Rechecked the renderer, 1,387 text references, 129 graphic placements and all 209 changed sectors. Later floors, endings and real hardware still need testing.
+
 ## Repository setup
 
 - Added the English-only source workflow, editing guide, patch instructions, contributor credits and a configurable DuckStation AI source directory. The game build remains at 0.1.3.

@@ -12,29 +12,34 @@ Join the [Retro Trans Discord](https://discord.gg/nZBZfTDfCP) or [open an issue]
 
 ## Play it
 
-**No patch has been published yet.** The current development build is **0.1.3**. It covers dialogue, briefings, menus, memory-card prompts, weapon help, puzzle clues and staff credits. The voices and music are unchanged. You can [build it locally](#translate-it) from your own disc.
+Get [Expert English v0.8.0](https://github.com/retro-trans/Expert/releases/tag/v0.8.0) for the Japanese PlayStation disc. The patch translates dialogue, briefings, menus, memory-card prompts, weapon help, puzzle clues and credits. Voices and music are unchanged.
 
 ### Apply
 
-| Edition | Clean input | Patch produced by the local build |
-| --- | --- | --- |
-| PlayStation, Japan, SLPS-00342 | `Expert (Japan) (Track 01).bin` | `Expert (English) v0.1.3.xdelta` |
+Download [Retro Trans](https://github.com/retro-trans/retro-trans-tools/releases/latest). Open **Automatic**, refresh the catalog and select your original **Track 01 BIN**. Choose **Latest**, then **Patch**. Save the result in a new folder as `Expert-English-v0.8.0.bin`. Only a split raw BIN with 2,352 bytes per sector is supported. Keep the original files together.
 
-The input is a raw 2,352-byte-per-sector data track. Its SHA-256 should be `0862a573cd43a61d83024027b1f36d9ef240ab64e5e6ed3a7d2a7192b75f84f7`. Check the [disc manifest](docs/disc.json) for the CUE and all 21 tracks.
+| Platform | Edition or DLC | Required input | Patch |
+| --- | --- | --- | --- |
+| PlayStation | Japan, SLPS-00342 | `Expert (Japan) (Track 01).bin` | `Expert-English-v0.8.0.xdelta` |
 
-The build already makes a playable set. Open **`work/output/Expert (English) v0.1.3.cue`** with the BIN and all 20 audio tracks beside it.
+For manual patching, download the xdelta asset and run this command in a folder containing the patch and a copy of your original data track.
 
-To apply the generated patch separately, run this example from the project root with a new, empty destination folder.
-
-```powershell
-New-Item -ItemType Directory -Path play
-py -3.11 tools/vcdiff.py apply "Expert (Japan) (Track 01).bin" "work/output/Expert (English) v0.1.3.xdelta" "play/Expert (English) v0.1.3.bin"
-Copy-Item -LiteralPath "work/output/Expert (English) v0.1.3.cue" -Destination play
-Copy-Item -Path "work/output/Expert (Japan) (Track *).bin" -Destination play
-Get-FileHash -LiteralPath "play/Expert (English) v0.1.3.bin"
+```sh
+xdelta3 -d -s "Expert (Japan) (Track 01).bin" Expert-English-v0.8.0.xdelta Expert-English-v0.8.0.bin
 ```
 
-Compare the result to `target` in the [build manifest](docs/build.json), then open the CUE in `play`. Leave the original disc files together. An earlier English memory-card save loaded on 0.1.3 in DuckStation. Back up your card and start the new build from a fresh boot. Emulator save states are build-specific.
+**For either method**, download `Expert-English-v0.8.0.cue` and put it beside the English BIN. Copy your original audio tracks 02–21 into that folder with their original names, from `Expert (Japan) (Track 02).bin` through `Expert (Japan) (Track 21).bin`. **Boot the English CUE** to play with music.
+
+Both data tracks are 66,860,304 bytes each. Check downloads against `SHA256SUMS.txt` and the BIN files against these SHA-256 hashes.
+
+| Track 01 | SHA-256 |
+| --- | --- |
+| Original | `0862a573cd43a61d83024027b1f36d9ef240ab64e5e6ed3a7d2a7192b75f84f7` |
+| English | `36dc0c16132b7de2001c209f3b4aa62eabde859ec045a1dd938f44e209246210` |
+
+Back up your memory card and boot the disc fresh. An earlier English card save loaded in DuckStation on the same game data. Avoid carrying emulator save states across builds.
+
+See the [disc manifest](docs/disc.json) for all original track hashes. If you [build locally](#translate-it), the build prepares the full set in `work/output`. Boot `Expert (English) v0.8.0.cue` in that folder.
 
 ## Check the translation
 
@@ -93,6 +98,6 @@ The sector and VCDIFF helpers came from the Brave Saga translation toolset. [Duc
 
 - **Translation** covers 1,314 story rows across 778 pages, 73 menu, card and location references, and 129 graphic placements.
 - **Review** included AI-assisted accuracy, editorial and proofreading passes. Human proofreading coverage has not been measured.
-- **Testing** cleared the Garage, 4F Hotel and 13F Power Room on earlier builds. The run reached 21F Hotel. Version 0.1.3 passed the renderer checks and targeted gameplay, load and save tests. Later missions, endings and real hardware still need testing.
+- **Testing** cleared the Garage, 4F Hotel and 13F Power Room on earlier builds. The run reached 21F Hotel. Version 0.8.0 has identical game data to 0.1.3, which passed the renderer checks and targeted gameplay, load and save tests. Later missions, endings and real hardware still need testing.
 
 See the [test report and known issues](docs/coverage.md) and [changelog](CHANGELOG.md).

@@ -1,4 +1,4 @@
-# Debugging Expert 0.1.3
+# Debugging Expert 0.8.0
 
 Run from the project root. The private profile is in `work/emulator/duck`. For this optional Windows workflow, set `$env:EXPERT_DUCK_SOURCE` to your own [DuckStation AI](https://github.com/headless-emu/duckstation) installation with a portable emulator and your own BIOS. If the private profile is missing, run `./tools/duck.ps1 setup` once to copy the installed controller, emulator and BIOS from that installation. The wrapper checks process identity and mute settings and supports EXPERT_GDB_PORT, default 24681. Keep one controller active.
 
@@ -29,14 +29,14 @@ py -3.11 tools/inventory.py --audit
 
 The lookup shows the original line, current English, pixel advance and address of its pointer. Inspect local text in UTF-8. State extraction accepts DuckStation v109 Zstandard states and writes new .ram and .vram files beside the state when passed --write. The CPU harness executes the rebuilt dialogue and menu routines using Unicorn. It intercepts LoadImage, DrawSync and the wait routine. It checks tile positions, palette indices and page type against the independent font layout for every entry. It cannot test input, actual GPU scheduling, enemy AI or script reachability.
 
-Checkpoints are local. On a fresh setup, make a checkpoint on the first completed briefing page, IDs 30–31, before advancing to the next page. Use `./tools/duck.ps1 save 1` with a free slot 1, then stop the emulator and copy that state to `work/emulator/states/v013_briefing.sav` after creating the states directory. See `work/ui/013-briefing.png`. Use only with the 0.1.3 disc. With the project emulator stopped, back up an existing slot 1 before copying the matching state into it. Restore the previous slot after the preview session.
+Checkpoints are local. On a fresh setup, make a checkpoint on the first completed briefing page, IDs 30–31, before advancing to the next page. Use `./tools/duck.ps1 save 1` with a free slot 1, then stop the emulator and copy that state to `work/emulator/states/v080_briefing.sav` after creating the states directory. See `work/ui/013-briefing.png`. Use only with the 0.8.0 disc. With the project emulator stopped, back up an existing slot 1 before copying the matching state into it. Restore the previous slot after the preview session.
 
 ```powershell
 $slot = 'work/emulator/duck/portable/savestates/SLPS-00342_1.sav'
 if (Test-Path -LiteralPath $slot) {
     Copy-Item -LiteralPath $slot -Destination "$slot.$([guid]::NewGuid()).bak"
 }
-Copy-Item -LiteralPath work/emulator/states/v013_briefing.sav -Destination $slot
+Copy-Item -LiteralPath work/emulator/states/v080_briefing.sav -Destination $slot
 ./tools/duck.ps1 start
 ./tools/duck.ps1 load 1
 py -3.11 tools/debug.py preview 924
@@ -67,6 +67,6 @@ Preview checks the paused stack, font code and English source bytes. It redirect
 
 For a trace, run `./tools/duck.ps1 debug until 800f9270 --timeout 5` just before entering a page. Read A0, RA and the 20 descriptor bytes. The pointer is at +16, the row offset at +12. The controller also supports debug watch, debug disasm and debug dumpram. Native controller injection made an input breakpoint unnecessary. No free RAM or thread-safe code patch point is assumed.
 
-The importer relocates rows within a shared pool made from existing string regions. The PS1 uses little-endian absolute pointers. Four ASCII digits and the spacer begin a page. A visible English byte has bit 7 set. E1, E2 or E3, the spacer, K and three digits terminate a page. Wrap is explicit. Each row uses up to sixteen 16×16 tiles in 8-bit indexed color. The dialogue texture starts at VRAM word X 768, Y 480 or 496. Card text uses X 896, Y 256 plus the row offset. The 0.1.3 font occupies 851 of the original 952 bytes. The first 190 bytes hold 95 little-endian descriptors indexed by printable ASCII. The top four bits give the advance and the low twelve bits give a byte offset from the font base. Each byte there indexes a 12-bit vertical column in the halfword dictionary at base + 190. Bit zero is the top pixel. The blitter writes twelve native scanlines between two blank rows above and below. It carries a partial glyph across tile boundaries.
+The importer relocates rows within a shared pool made from existing string regions. The PS1 uses little-endian absolute pointers. Four ASCII digits and the spacer begin a page. A visible English byte has bit 7 set. E1, E2 or E3, the spacer, K and three digits terminate a page. Wrap is explicit. Each row uses up to sixteen 16×16 tiles in 8-bit indexed color. The dialogue texture starts at VRAM word X 768, Y 480 or 496. Card text uses X 896, Y 256 plus the row offset. The 0.8.0 font occupies 851 of the original 952 bytes. The first 190 bytes hold 95 little-endian descriptors indexed by printable ASCII. The top four bits give the advance and the low twelve bits give a byte offset from the font base. Each byte there indexes a 12-bit vertical column in the halfword dictionary at base + 190. Bit zero is the top pixel. The blitter writes twelve native scanlines between two blank rows above and below. It carries a partial glyph across tile boundaries.
 
 The first smoke build lost two initial letters at ID 30. The six-byte header now includes the spacer. The first CUE also failed to open with parent-relative paths. The test directory now contains independent audio copies. Both regressions were retested from a new process.

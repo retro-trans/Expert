@@ -26,3 +26,4 @@ work/ui/jp-*
 /play/
 .env
 .env.*
+/work/releases/
